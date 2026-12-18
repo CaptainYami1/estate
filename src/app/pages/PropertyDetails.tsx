@@ -244,7 +244,7 @@ export function PropertyDetails() {
 
                 {/* Email Contact */}
                 <a
-                  href="mailto:info@luxeestate.com?subject=Property%20Inquiry%20-%20Modern%20Luxury%20Villa"
+                  href="mailto:info@vineyardofnature.com?subject=Property%20Inquiry%20-%20Modern%20Luxury%20Villa"
                   className="flex items-center gap-4 p-4 bg-primary/5 hover:bg-primary/10 border border-primary/20 rounded-lg transition-all group"
                 >
                   <div className="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 transition-colors">
@@ -252,7 +252,7 @@ export function PropertyDetails() {
                   </div>
                   <div className="flex-1">
                     <p className="font-semibold text-sm">Email Us</p>
-                    <p className="text-primary text-sm">info@luxeestate.com</p>
+                    <p className="text-primary text-sm">info@vineyardofnature.com</p>
                   </div>
                 </a>
 

@@ -1,4 +1,4 @@
-
+import { Link } from "react-router-dom";
 import { motion } from "motion/react";
 import { Bed, Bath, Square, MapPin } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
@@ -16,7 +16,7 @@ interface PropertyCardProps {
 }
 
 export function PropertyCard({
-  
+  id,
   image,
   title,
   location,
@@ -26,22 +26,19 @@ export function PropertyCard({
   sqft,
   // type = "For Sale"
 }: PropertyCardProps) {
-  
-
   return (
-    <motion.div
-      whileHover={{ y: -8 }}
-      transition={{ duration: 0.3 }}
-      className="group bg-card rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all border border-border bottom-0!"
-    >
-      {/* <Link to={`/property/${id}`}> */}
+    <Link to={`/property/${id}`} className="block h-full">
+      <motion.div
+        whileHover={{ y: -8 }}
+        transition={{ duration: 0.3 }}
+        className="group bg-card rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all border border-border bottom-0! h-full"
+      >
         <div className=" h-64 overflow-hidden">
           <ImageWithFallback
             src={image}
             alt={title}
             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
           />
-         
         </div>
 
         <div className="p-6">
@@ -71,18 +68,8 @@ export function PropertyCard({
               </div>
             </div>
           </div>
-
-         {/* <div className="flex items-center justify-between">
-             <div>
-              <p className="text-sm text-muted-foreground mb-1">Price</p>
-              <p className="text-2xl font-bold text-primary">{price}</p>
-            </div> 
-            <button className="bg-primary text-primary-foreground px-6 py-2.5 rounded-lg hover:bg-primary/90 transition-colors">
-              View Details
-            </button>
-          </div>*/}
         </div>
-      {/* </Link> */}
-    </motion.div>
+      </motion.div>
+    </Link>
   );
 }

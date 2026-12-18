@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import Slick from "react-slick";
+import { Link } from "react-router-dom";
 import { Award, Target, Eye, Users } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import dire1 from "../../assets/IMG-20260403-WA0002.jpg";
@@ -17,12 +18,12 @@ export function About() {
     {
       name: "Francis Omoregbe A. Ehikhaese",
       role: "CEO & Managing Director",
-      image: dire1,
+      image: dire2,
     },
     {
       name: "Kehinde A. O. Isijola",
       role: "Director",
-      image: dire2,
+      image: dire1,
     },
     {
       name: "Godsent Osagie Ehikhaese",
@@ -296,9 +297,11 @@ export function About() {
             <p className="text-xl mb-8 opacity-90">
               Let's find your perfect property together
             </p>
-            <button className="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-all hover:scale-105">
-              Get in Touch
-            </button>
+            <Link to="/contact">
+              <button className="bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-all hover:scale-105">
+                Get in Touch
+              </button>
+            </Link>
           </motion.div>
         </div>
       </section>

@@ -92,7 +92,7 @@ export function Contact() {
               <div className="space-y-4">
                 {/* Phone Contact */}
                 <motion.a
-                  href="tel:+15551234567"
+                  href="tel:+2348037161694"
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                   className="block bg-card p-6 rounded-xl border border-border hover:border-primary transition-all shadow-md hover:shadow-lg"
@@ -103,7 +103,7 @@ export function Contact() {
                     </div>
                     <div className="flex-1">
                       <h3 className="font-semibold text-lg mb-1">Call Us Now</h3>
-                      <p className="text-primary font-medium">+234 803 616 1694</p>
+                      <p className="text-primary font-medium">+234 803 716 1694</p>
                       <p className="text-sm text-muted-foreground">Available Mon-Sat, 9AM-6PM</p>
                     </div>
                     <Send className="h-5 w-5 text-muted-foreground" />
@@ -112,7 +112,7 @@ export function Contact() {
 
                 {/* Email Contact */}
                 <motion.a
-                  href="mailto:info@vineyardofnature@gmail.com?subject=Property%20Inquiry"
+                  href="mailto:info@vineyardofnature.com?subject=Property%20Inquiry"
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
                   className="block bg-card p-6 rounded-xl border border-border hover:border-primary transition-all shadow-md hover:shadow-lg"
@@ -123,7 +123,7 @@ export function Contact() {
                     </div>
                     <div className="flex-1">
                       <h3 className="font-semibold text-lg mb-1">Email Us</h3>
-                      <p className="text-primary font-medium">info@vineyardofnature@gmail.com</p>
+                      <p className="text-primary font-medium">info@vineyardofnature.com</p>
                       <p className="text-sm text-muted-foreground">We'll respond within 24 hours</p>
                     </div>
                     <Send className="h-5 w-5 text-muted-foreground" />
@@ -176,14 +176,14 @@ export function Contact() {
                 <div className="space-y-2 text-sm">
                   <p className="text-muted-foreground">
                     <span className="font-medium">Sales Team:</span>{" "}
-                    <a href="mailto:sales@vineyardofnature@gmail.com" className="text-primary hover:underline">
-                      sales@vineyardofnature@gmail.com
+                    <a href="mailto:sales@vineyardofnature.com" className="text-primary hover:underline">
+                      sales@vineyardofnature.com
                     </a>
                   </p>
                   <p className="text-muted-foreground">
                     <span className="font-medium">Support:</span>{" "}
-                    <a href="mailto:support@vineyardofnature@gmail.com" className="text-primary hover:underline">
-                      support@vineyardofnature@gmail.com
+                    <a href="mailto:support@vineyardofnature.com" className="text-primary hover:underline">
+                      support@vineyardofnature.com
                     </a>
                   </p>
                  

@@ -156,11 +156,37 @@ export function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Services</h3>
             <ul className="space-y-2">
-              <li className="text-muted-foreground text-sm">Buy Property</li>
-              <li className="text-muted-foreground text-sm">Sell Property</li>
-              <li className="text-muted-foreground text-sm">Rent Property</li>
-              <li className="text-muted-foreground text-sm">
-                Property Management
+              <li>
+                <Link
+                  to="/listings"
+                  className="text-muted-foreground hover:text-primary transition-colors text-sm"
+                >
+                  Buy Property
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/contact"
+                  className="text-muted-foreground hover:text-primary transition-colors text-sm"
+                >
+                  Sell Property
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/listings"
+                  className="text-muted-foreground hover:text-primary transition-colors text-sm"
+                >
+                  Rent Property
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/contact"
+                  className="text-muted-foreground hover:text-primary transition-colors text-sm"
+                >
+                  Property Management
+                </Link>
               </li>
             </ul>
           </div>
@@ -181,7 +207,11 @@ export function Footer() {
               </li>
               <li className="flex items-center space-x-3 text-sm text-muted-foreground">
                 <Mail className="h-5 w-5 text-primary flex-shrink-0" />
-                <span>info@vineyardofnature.com</span>
+                <span>
+                  <a href="mailto:info@vineyardofnature.com">
+                    info@vineyardofnature.com
+                  </a>
+                </span>
               </li>
             </ul>
           </div>
